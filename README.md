@@ -1,6 +1,6 @@
 # DermaBridge — Protótipo Conceitual Beauty Tech (B2B2C)
 
-> **Aviso importante:** Este é um **protótipo conceitual e estudo de caso independente** desenvolvido em um sprint rápido de 1 dia com foco em Engenharia de Software, Arquitetura de Produto e visão de ecossistema B2B2C. Todos os dados, produtos, valores e termos dermatológicos são fictícios/ilustrativos, sem finalidade médica ou comercial e **sem vínculo oficial com o Grupo L'Oréal**.
+> **Aviso importante:** Este é um **protótipo conceitual e estudo de caso independente** desenvolvido com foco em Engenharia de Software, Arquitetura de Produto e visão de ecossistema B2B2C. Todos os dados, produtos, valores e termos dermatológicos são fictícios/ilustrativos, sem finalidade médica ou comercial e **sem vínculo oficial com o Grupo L'Oréal**.
 
 ---
 
